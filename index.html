@@ -1,0 +1,464 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuestionVault</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">
+      <p>BINARY BRAINS</p>
+      <span>(QuestionVault)</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#years">Years</a></li>
+      <li><a href="#scanner">Scanner</a></li>
+      <li><a href="#pyqs">PYQs</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <h1>Your Digital Library for Question Papers</h1>
+      <p>Access previous year papers instantly.</p>
+      <button id="exploreBtn">Explore Now</button>
+    </div>
+  </section>
+
+  <!-- Year Filters -->
+  <section class="years-section" id="years">
+    <h2>Browse by Year</h2>
+    <div class="year-filters">
+      <button>1st Year</button>
+      <button>2nd Year</button>
+      <button>3rd Year</button>
+      <button>4th Year</button>
+    </div>
+
+    <div class="filter-box">
+
+    <!-- Semester Dropdown -->
+    <select id="semester" onchange="updateSubjects()">
+        <option value="">Select Semester</option>
+        <option value="1">Semester 1</option>
+        <option value="2">Semester 2</option>
+        <option value="3">Semester 3</option>
+        <option value="4">Semester 4</option>
+        <option value="5">Semester 5</option>
+        <option value="6">Semester 6</option>
+        <option value="7">Semester 7</option>
+        <option value="8">Semester 8</option>
+    </select>
+
+    <!-- Subject Dropdown -->
+    <select id="subject">
+        <option>Select Subject</option>
+    </select>
+
+    
+</div>
+<script>
+    function updateSubjects() {
+    const semester = document.getElementById("semester").value;
+    const subjectDropdown = document.getElementById("subject");
+
+    const subjects = {
+        1: ["Maths 1", "Physics", "PPS","Electrical"],
+        2: ["Maths 2", "Chemistry", "Mechanical","Electronics"],
+        3: ["DSA", "Digital Logic", "OOP"],
+        4: ["DBMS", "Operating Systems", "CN"],
+        5: ["Software Engineering", "Java", "Web Tech"],
+        6: ["AI", "Compiler Design", "Computer Graphics"],
+        7: ["Cloud Computing", "Machine Learning"],
+        8: ["Project", "Cyber Security"]
+    };
+
+    subjectDropdown.innerHTML = "<option>Select Subject</option>";
+
+    if (subjects[semester]) {
+        subjects[semester].forEach(subject => {
+            let option = document.createElement("option");
+            option.text = subject;
+            option.value = subject;
+            subjectDropdown.add(option);
+        });
+    }
+}
+</script>
+<button>Search</button>
+    
+<div class="pyq-year">
+    <h3>1st Year</h3>
+
+    <!-- Mathematics -->
+    <details>
+        <summary>📁 Mathematics</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Physics -->
+    <details>
+        <summary>📁 Physics</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Programming for Problem Solving -->
+    <details>
+        <summary>📁 Programming for Problem Solving</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Analytical Mathematics -->
+    <details>
+        <summary>📁 Analytical Mathematics</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Mechanical -->
+    <details>
+        <summary>📁 Mechanical</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Electronics -->
+    <details>
+        <summary>📁 Electronics</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Electrical -->
+    <details>
+        <summary>📁 Electrical</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Chemistry -->
+    <details>
+        <summary>📁 Chemistry</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+    <h3>2nd Year</h3>
+
+    <!-- Mathematics -->
+    <details>
+        <summary>📁 Mathematics 3</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Physics -->
+    <details>
+        <summary>📁 DSA</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Programming for Problem Solving -->
+    <details>
+        <summary>📁 Python</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Analytical Mathematics -->
+    <details>
+        <summary>📁 OOPs</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Mechanical -->
+    <details>
+        <summary>📁 Discrete Mathematics</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Electronics -->
+    <details>
+        <summary>📁 COA</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+      <h3>3rd Year</h3>
+
+    <!-- Mathematics -->
+    <details>
+        <summary>📁 Computer Networks</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Physics -->
+    <details>
+        <summary>📁 Theory of Computation</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Programming for Problem Solving -->
+    <details>
+        <summary>📁 Full stack web development</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Analytical Mathematics -->
+    <details>
+        <summary>📁 Ai/ml</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+      <h3>4th Year</h3>
+
+    <!-- Mathematics -->
+    <details>
+        <summary>📁 IOT</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Physics -->
+    <details>
+        <summary>📁 Cloud Security</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Programming for Problem Solving -->
+    <details>
+        <summary>📁 Netframeworks</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+    <!-- Analytical Mathematics -->
+    <details>
+        <summary>📁 Data mining</summary>
+        <ul>
+            <li><a href="#">2020 Question Paper</a></li>
+            <li><a href="#">2021 Question Paper</a></li>
+            <li><a href="#">2022 Question Paper</a></li>
+            <li><a href="#">2023 Question Paper</a></li>
+            <li><a href="#">2024 Question Paper</a></li>
+            <li><a href="#">2025 Question Paper</a></li>
+        </ul>
+    </details>
+
+
+    
+    
+
+
+</div>
+
+      
+  </section>
+
+  <!-- Cards -->
+  <section class="cards">
+    <div class="card">
+        
+      <h3>Smart Search</h3>
+      <p>Find papers instantly.</p>
+    </div>
+
+    <div class="card">
+        <h3>Download fast</h3>
+      <p>Download in one click.</p>
+    </div>
+
+    <div class="card">
+      <h3>Analytics</h3>
+      <p>Track trending papers.</p>
+    </div>
+  </section>
+
+  <!-- Scanner -->
+  <section class="lens-section" id="scanner">
+    <h2>Smart Paper Scanner</h2>
+    <p>Upload a paper image to identify subject and year.</p>
+    <div class="lens-box">
+      <input type="file" accept="image/*">
+      <button id="scanBtn">Scan Paper</button>
+    </div>
+  </section>
+
+  
+        
+        
+    
+   
+
+  <!-- About -->
+  <section class="about" id="about">
+    <h2>About Us</h2>
+    <p>QuestionVault helps students access question papers in a smart digital format.</p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2026 QuestionVault Binary Brains</p>
+  </footer>
+
+  <script>
+    document.getElementById("exploreBtn").onclick = function() {
+      document.getElementById("years").scrollIntoView({behavior:"smooth"});
+    };
+
+    document.getElementById("scanBtn").onclick = function() {
+      alert("Scanning Question Paper...");
+    };
+
+    document.querySelectorAll(".year-filters button").forEach(btn=>{
+      btn.onclick=function(){
+        alert("Showing " + this.innerText + " papers");
+      }
+    });
+  </script>
+
+</body>
+</html>
+
